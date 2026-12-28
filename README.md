@@ -6,8 +6,8 @@ I build cross-platform mobile apps with Flutter and React Native, backed by Fire
 
 ## What I'm building
 
-- **Otolog**: vehicle expense, fuel/EV and maintenance tracker. Flutter, Firebase, RevenueCat, Google ML Kit. In Google Play testing.
-- **Mentora**: student-coach marketplace with real-time chat and push notifications. Flutter, Riverpod, Firebase, Cloud Functions. Awaiting store review.
+- **Otolog**: vehicle expense, fuel/EV and maintenance tracker. Flutter, Firebase, RevenueCat, Google ML Kit. Live on [Google Play](https://play.google.com/store/apps/details?id=app.otolog.android).
+- **Mentora**: student-coach marketplace with real-time chat and push notifications. Flutter, Riverpod, Firebase, Cloud Functions. In Google Play closed testing.
 - **Multiplayer board game platform**: real-time, server-authoritative, multiple games. React, TypeScript, Socket.io.
 
 These projects live in private repositories. I'm happy to walk through the code on request.
